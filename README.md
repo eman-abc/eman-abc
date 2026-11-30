@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/eman-chaudhary/"><img src="https://img.shields.io/badge/LinkedIn-eman--chaudhary-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:eman.abc05@gmail.com"><img src="https://img.shields.io/badge/Email-eman.abc05@gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/eman-abc/eman-abc/blob/main/Eman_Chaudhary_Research_Resume.pdf"><img src="https://img.shields.io/badge/Research%20resume-PDF-444444?style=flat"/></a>
+  <a href="https://github.com/eman-abc/eman-abc/blob/main/Eman_Chaudhary_Research_Resume_for_GitHub.pdf"><img src="https://img.shields.io/badge/Research%20resume-PDF-444444?style=flat"/></a>
 </p>
 
 ---
@@ -14,7 +14,7 @@
 <table align="right">
   <tr>
     <td align="center">
-      <a href="https://github.com/eman-abc/eman-abc/blob/main/Eman_Chaudhary_Research_Resume.pdf">
+      <a href="https://github.com/eman-abc/eman-abc/blob/main/Eman_Chaudhary_Research_Resume_for_GitHub.pdf">
         <img src="./resume_thumbnail.png" alt="Research resume thumbnail" width="190">
       </a>
       <br>
@@ -24,8 +24,6 @@
 </table>
 
 I study responsible AI for health care through an equity, diversity and inclusion (EDI) lens: how language-model systems follow claims they should question, use demographic cues they should not, and treat groups differently. I am especially interested in **agentic and multi-agent systems**, where one model's text becomes another's input and bias can pass unnoticed.
-
-I combine large behavioural audits with **causal interpretability** (activation patching and steering) and **pre-specified statistical analysis** (locked analysis plans, held-out confirmation, equivalence tests). I also build human-in-the-loop agentic systems, so I care about repairs that can actually be deployed.
 
 **Currently:** Full Stack AI Intern at Savv Pro Solutions, and applying to thesis-based master's programs in Canada for Fall 2027.
 
@@ -38,10 +36,11 @@ I combine large behavioural audits with **causal interpretability** (activation 
 
 **Where a False Consensus Enters the Model: Behavioural and Mechanistic Evidence on Bias and Deference in Multi-Agent Clinical Language-Model Systems** (75-page technical report, unpublished; available on request)
 
-- Pre-specified audit of how demographic cues and a false peer consensus pass between clinical LLM agents: 793 cases, 3 API models and 5 open-weight models, about 197K calls, with matched placebo carriers and an unattributed-statement control.
+- Audit of how demographic cues and a false peer consensus pass between clinical LLM agents, with the analysis plan frozen before analysis: 793 cases, 3 API models (about 197K calls) and 5 open-weight models, with matched placebo carriers and an unattributed-statement control.
 - **Activation patching** (PyTorch, TransformerLens, Hugging Face hooks): in the open-weight models a false consensus moved answers strongly, and attention rather than MLP outputs carried the effect in all ten model-route settings.
-- **Steering** with a cross-fitted mean-difference direction generalized to held-out cases in 8 of 10 settings but undid only part of the effect. Demographic footers were linearly decodable yet inert.
+- **Steering** with a cross-fitted mean-difference direction generalized to held-out cases in 8 of 10 settings but undid only part of the effect. Single demographic footers were linearly decodable at the decision token yet changed the consensus effect by under 5% in all 60 tests; stacked income footers did change it in four of five models.
 - Audit-driven rebuild fixed truncated case facts, a wrong-answer target imbalance and a retry bug behind 16% of pilot call failures.
+- Code: [multi-agent-clinical-bias](https://github.com/eman-abc/multi-agent-clinical-bias)
 
 ### Publication
 
@@ -63,12 +62,12 @@ I combine large behavioural audits with **causal interpretability** (activation 
 - **99.7% fewer parameters** than a HARDenseRNN baseline (33.7M to 90,066) with accuracy 95.21% and macro-F1 87.08% on WISDM.
 - Teacher-student distillation produced a 2,790-parameter CNN student; quantization, pruning and weight clustering reached a **27.45 KB** model.
 
-#### [SmartSketch: Multi-Agent Forensic Facial Composite System](https://github.com/eman-abc/SmartSketchAI) (final-year project, graded A)
+#### [SmartSketch: Agentic Forensic Facial Composite System](https://github.com/eman-abc/SmartSketchAI) (final-year project, graded A)
 > `LangGraph` `SDXL 1.0` `LoRA` `ControlNet` `Qwen2.5` `OpenAI CLIP` `FastAPI`
 
-*Supervisor: Dr. Hashir Moheed Kiani*
+*Supervisor: Dr. Hashir Moheed Kiani · Team of three · My role: [your part, e.g. LangGraph agent and verification loop]*
 
-- 4-stage multi-agent pipeline (analyze, route, artist, verify) with checkpointed state, schema-validated outputs and NSFW/age safety gates.
+- Academic prototype: a 4-node LangGraph agent (analyze, route, artist, verify) with checkpointed state, schema-validated outputs and NSFW/age safety gates.
 - Closed-loop evaluation (CLIP alignment, face-identity similarity, SSIM, Qwen2.5-VL critic) raised mean CLIP score from 0.61 to 0.65; shared diffusion components cut synthesis time by **50% (about 8.1 s per edit)**.
 
 #### Sign2Text: self-supervised sign-language video-text alignment (prototype)
@@ -124,7 +123,7 @@ Contributing to an on-premises AI front-office assistant for a private healthcar
 **Research methods**
 ```text
 Bias and fairness auditing (counterfactual, placebo-controlled) · Activation patching · Activation steering
-Linear probes · Bootstrap CIs · Equivalence tests · Pre-specified analysis plans · LLM evaluation and benchmarking
+Linear probes · Bootstrap CIs · Equivalence tests · Frozen analysis plans · LLM evaluation and benchmarking
 ```
 
 **LLMs and agents**
